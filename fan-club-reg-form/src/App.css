@@ -1,0 +1,182 @@
+@font-face {
+  font-family: "Chango";
+  src: url("./assets/Chango-Regular.ttf") format("truetype");
+}
+
+:root {
+  --color-one: #ffc067;
+  --color-two: #e0cd95;
+  --color-three: #ffe466;
+  --color-four: #cc9f35;
+  --color-five: #d47739;
+  --text-dark: #5b3b1d;
+  --white: #fffaf2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(to bottom, var(--color-three), var(--color-two));
+  color: var(--text-dark);
+}
+
+.app {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  margin-top: 1rem;
+  font-size: 2rem;
+  color: var(--color-five);
+}
+
+.header-image {
+  width: 400px;
+  max-width: 100%;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.alpaca-form,
+.output-box {
+  background-color: var(--white);
+  border: 3px solid var(--color-four);
+  border-radius: 24px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 450px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
+.form-group label,
+.form-group legend {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+input[type="text"] {
+  padding: 0.8rem 1rem;
+  border: 2px solid var(--color-four);
+  border-radius: 16px;
+  font-size: 1rem;
+  background-color: #fffdf7;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: var(--color-five);
+  box-shadow: 0 0 0 3px rgba(212, 119, 57, 0.2);
+}
+
+.checkbox-group {
+  border: 2px solid var(--color-four);
+  border-radius: 18px;
+  padding: 1rem;
+  background-color: #fff8e8;
+}
+
+.checkbox-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.checkbox-label input {
+  margin-right: 0.5rem;
+}
+
+.submit-button {
+  background-color: var(--color-five);
+  color: white;
+  border: none;
+  border-radius: 999px;
+  padding: 0.9rem 1.4rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-button:hover {
+  background-color: var(--color-four);
+}
+
+.output-box h2 {
+  margin-top: 0;
+  color: var(--color-five);
+}
+
+.output-box p {
+  margin: 0.7rem 0;
+  line-height: 1.5;
+}
+
+.thank-you-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background: linear-gradient(to bottom, var(--color-one), var(--color-three));
+}
+
+.thank-you-card {
+  background-color: var(--white);
+  border: 3px solid var(--color-four);
+  border-radius: 30px;
+  padding: 2rem;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.thank-you-heading {
+  font-family: "Chango", cursive;
+  font-size: 2rem;
+  color: var(--color-five);
+  margin-bottom: 1.5rem;
+}
+
+.thank-you-image {
+  width: 250px;
+  max-width: 100%;
+  border-radius: 20px;
+  border: 3px solid var(--color-four);
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .thank-you-heading {
+    font-size: 1.5rem;
+  }
+}
